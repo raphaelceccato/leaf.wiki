@@ -23,7 +23,7 @@ Creates a game window.
 Plays a sound in the specified sound channel.  
 
 **Parameters:**  
-**`sound`**: a pointer to a `Sound` object
+**`sound`**: a pointer to a `Sound` object  
 **`channel`**: the number of the channel to play the sound. The allowed range is from `0` to `NUM_SOUND_CHANNELS - 1`
 
 
