@@ -8,9 +8,9 @@ You should create a Engine object in your game startup code and remember to dele
 Creates a game window.  
 
 **Parameters:**  
-`title`: the title of the window  
-`width` and `height`: the size of the window  
-`resizable`: determines if the window can be resized and maximized  
+**`title`**: the title of the window  
+**`width`** and `height`: the size of the window  
+**`resizable`**: determines if the window can be resized and maximized  
 
 **Returns:** a `Window` pointer. This object is handled automatically by the library, so you **should not call delete on it**
 
@@ -23,12 +23,12 @@ Creates a game window.
 Plays a sound in the specified sound channel.  
 
 **Parameters:**  
-`sound`: a pointer to a `Sound` object
-`channel`: the number of the channel to play the sound. The allowed range is from `0` to `NUM_SOUND_CHANNELS - 1`
+**`sound`**: a pointer to a `Sound` object
+**`channel`**: the number of the channel to play the sound. The allowed range is from `0` to `NUM_SOUND_CHANNELS - 1`
 
 
 ## `getSoundChannel(int channel)`  
 **Parameters:**  
-`channel`: index of the channel (the allowed range is from `0` to `NUM_SOUND_CHANNELS - 1`)  
+**`channel`**: index of the channel (the allowed range is from `0` to `NUM_SOUND_CHANNELS - 1`)  
 
 **Returns:** the pointer to a `SoundChannel` object
