@@ -4,3 +4,5 @@ leaf is a small game development library that provides easy to use abstractions 
 
 
 This wiki is meant to serve as a documentation of the library. You can browse the pages to see how to use it
+
+**(currently, this wiki is still incomplete)**
